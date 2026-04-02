@@ -1,0 +1,121 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* BOTÓN PRINCIPAL */
+.btn-consulta {
+  display: inline-block;
+  padding: 12px 20px;
+  background: linear-gradient(45deg, #000, #333);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  margin: 20px;
+  transition: 0.3s;
+}
+
+.btn-consulta:hover {
+  transform: scale(1.05);
+}
+
+/* SECCIÓN */
+.consultas {
+  padding: 60px 20px;
+  background: #0a0a0a;
+  color: #ffffff;
+}
+
+.contenedor {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+/* TEXTO */
+.consultas h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.descripcion {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+/* CARD */
+.card {
+  background: #111;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 350px;
+  margin: auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  animation: aparecer 0.8s ease;
+}
+
+/* BOTONES */
+.btn-wsp {
+  display: block;
+  background: #25D366;
+  color: #fff;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-wsp:hover {
+  background: #1da851;
+  transform: scale(1.05);
+}
+
+.btn-call {
+  display: block;
+  background: #222;
+  color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-call:hover {
+  background: #444;
+  transform: scale(1.05);
+}
+
+/* ELIMINA ESPACIOS BLANCOS */
+.copy {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #666;
+}
+
+
+/* ANIMACIÓN */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .consultas h2 {
+    font-size: 22px;
+  }
+
+  .card {
+    width: 90%;
+  }
+}

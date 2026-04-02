@@ -1,0 +1,23 @@
+<h1>🛒 Tu carrito</h1>
+
+<ul id="lista"></ul>
+<h2 id="total"></h2>
+
+<script>
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+let lista = document.getElementById("lista");
+let total = 0;
+
+<button id="checkoutBtn">Finalizar compra 🛒</button>
+
+carrito.forEach(prod => {
+    let li = document.createElement("li");
+    li.innerText = prod.nombre + " - $" + prod.precio;
+    lista.appendChild(li);
+
+    total += parseInt(prod.precio);
+});
+
+document.getElementById("total").innerText = "Total: $" + total;
+</script>

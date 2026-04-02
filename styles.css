@@ -1,0 +1,375 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* CONTENEDOR GENERAL */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Header principal */
+.header {
+  height: 400px; /* altura del header */
+  background-image: url("img/Lf4aQ.jpg"); /* 👈 tu imagen */
+  background-size: cover;      /* cubre todo */
+  background-position: center; /* centrada */
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Oscurecer un poco la imagen para que el texto se vea mejor */
+.overlay {
+  background: rgba(0, 0, 0, 0.5); /* capa oscura */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* Navegación */
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #25D366;
+}
+
+/* Logo y título */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 50px;
+  width: auto;
+  margin-right: 10px;
+}
+
+.site-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Navegación */
+.nav a {
+  color: #f1f1f1;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #25D366; /* verde WhatsApp / acento */
+}
+
+/* Responsive para pantallas pequeñas */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav {
+    margin-top: 10px;
+  }
+
+  .nav a {
+    margin-left: 0;
+    margin-right: 15px;
+  }
+}
+/* TITULO */
+.titulo {
+    text-align: left;
+    margin: 40px;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(4, 300px);
+    justify-content: right; /* 👈 ESTE ES EL CAMBIO IMPORTANTE */
+    gap: 20px;
+}
+
+/* CARD */
+/* From Uiverse.io by adamgiebl */ 
+.card {
+  width: 250px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  color: black;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+}
+
+/* Hover: se eleva + fondo negro */
+.card:hover {
+  transform: translateY(-10px);
+  background: #111;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Imagen */
+.card img {
+  width: 100%;
+}
+
+/* Contenido */
+.card-content {
+  padding: 15px;
+}
+
+/* Texto secundario */
+.descripcion {
+  color: #666;
+  transition: color 0.3s;
+}
+
+/* Cambia color del texto en hover */
+.card:hover .descripcion {
+  color: #ccc;
+}
+
+/* Botón */
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Botón también cambia en hover */
+.card:hover .btn {
+  background: #00c853;
+}
+/* BOTONES */
+
+ .btn-carrito,
+.btn-pagar,
+.btn-vaciar {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.btn-carrito {
+    background: black;
+    color: white;
+}
+
+.btn-pagar {
+    background: green;
+    color: white;
+}
+
+.btn-vaciar {
+    background: red;
+    color: white;
+}
+
+
+
+/* Botón carrito */
+.cart-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: black;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Botón carrito */
+.cart-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: black;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Contador */
+#cartCount {
+  background: red;
+  padding: 3px 8px;
+  border-radius: 50%;
+  margin-left: 5px;
+}
+
+/* Panel carrito */
+.cart-panel {
+  position: fixed;
+  top: -400px;
+  right: 20px;
+  width: 300px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  padding: 15px;
+  transition: top 0.4s ease;
+}
+
+/* Panel activo */
+.cart-panel.active {
+  top: 70px;
+}
+
+/* Botón vaciar */
+#clearCart {
+  background: #ff3d00;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+/* Lista de items */
+#cartItems li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Cruz eliminar */
+.remove-item {
+  cursor: pointer;
+  color: red;
+  font-weight: bold;
+}
+
+/* Botón de compra */
+.buy {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+ #checkoutBtn {
+  background-color: #25D366; /* verde WhatsApp */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#checkoutBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+#checkoutBtn:active {
+  transform: scale(0.95);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.center {
+ text-align: center;
+}
+
+.right {
+  text-align: right;
+}
+
+/* Footer principal */
+.footer {
+  background-color: #1a1a1a; /* fondo oscuro */
+  color: #f1f1f1;           /* texto claro */
+  text-align: center;
+  padding: 20px 10px;
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.3); /* sombra suave arriba */
+  transition: background-color 0.3s;
+}
+
+/* Hover opcional (si quieres que cambie de tono al pasar mouse) */
+.footer:hover {
+  background-color: #333333;
+}
+
+/* Para dispositivos pequeños */
+@media (max-width: 600px) {
+  .footer {
+    font-size: 13px;
+    padding: 15px 5px;
+  }
+}
+
+/* 📱 CELULAR */
+@media (max-width: 768px) {
+
+    .productos {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .logo-texto {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .carrito-panel {
+        width: 100%;
+    }
+}
+
+/* 📲 TABLET */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .productos {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+}
